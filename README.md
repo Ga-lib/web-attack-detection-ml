@@ -23,3 +23,16 @@ Test-set accuracy (multi-output: attack type + safe/malicious status):
 | Gaussian Naive Bayes (baseline) | 59.25% | 69.00% | 64.13% |
 
 Tree ensembles clearly beat the Naive Bayes baseline, which cannot model the feature interactions in network traffic.
+
+
+## ▶️ Run it yourself
+
+```bash
+git clone https://github.com/Ga-lib/web-attack-detection-ml.git
+cd web-attack-detection-ml
+python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scriptsctivate
+pip install -r requirements.txt
+jupyter notebook web-attack-detection-ml.ipynb
+```
+
+The notebook was written in Google Colab: cells that mount Google Drive (`from google.colab import drive`) can be skipped locally, and the dataset path in the loading cell should point to your local copy.
